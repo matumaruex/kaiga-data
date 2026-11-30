@@ -1,0 +1,142 @@
+{
+  "schema_version": "artwork-v2-source-recheck-1",
+  "id": "met-438817",
+  "checked_on": "2026-11-30",
+  "result": "PASS",
+  "result_applies_to": "proposed_artwork_and_current_visitor_draft",
+  "progress": "未完成",
+  "version": {
+    "baseline_commit": "aaeed87625c682103876386bff8e3a1667b680e2",
+    "artwork_record_sha256": "e2ad6ad1808250b9dae851d41a7c1cda325415c19ef9d00325f92f9521ca5257",
+    "artwork_record_hash_encoding": "UTF-8 JSON, ensure_ascii=False, sort_keys=True, separators=(comma,colon)",
+    "draft_path": "drafts/visitor-explanations/met-438817.json",
+    "draft_sha256": "061b8e91c52f538a8d0ccf1990026106f9a6e695abcfbddbf47c2fd2a5b7b255"
+  },
+  "sources": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/438817",
+      "access": "page_read_twice",
+      "locations": [
+        "Met overview first two paragraphs, object details and audio guide 6005 (Alison Hokanson on revised foreground figures and shifted central dancer)."
+      ],
+      "observed": "The source text and the specific claims of the already drafted Japanese visitor text were rechecked against the original source; the official picture was visually inspected. The recorded previous JPEG SHA is historical, not current network verification."
+    },
+    {
+      "url": "https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources",
+      "access": "page_read_once",
+      "locations": [
+        "The Met Open Access FAQ distinguishes public-domain artwork images and rights in independent museum prose."
+      ],
+      "observed": "Open Access FAQ reviewed, image public domain/CC0 does not automatically license official interpretive prose."
+    }
+  ],
+  "images": [
+    {
+      "id": "met-438817",
+      "kind": "original",
+      "url": "https://images.metmuseum.org/CRDImages/ep/original/DP-20101-001.jpg",
+      "sha256": "10059dd5a1da4ea6bf30e778c0d1a334e1ea104018415a93e4c79525a73bdeaf",
+      "byte_length": 5207233,
+      "status": 200,
+      "matches_registered_bytes": true,
+      "sha_checked_on": "2026-10-20",
+      "fresh_download_in_this_session": false,
+      "prior_evidence": "Previously measured official JPEG full SHA256 and HTTP status, retained from the 2026-10-20 registry, NOT freshly downloaded or rehashed in this session."
+    },
+    {
+      "id": "met-438817",
+      "kind": "display",
+      "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20101-001.jpg",
+      "sha256": "e06ff1c9490053cf3f9c8351d0f939febf9ef92b8059a809ba541d16ebfccde0",
+      "byte_length": 124833,
+      "status": 200,
+      "matches_registered_bytes": true,
+      "sha_checked_on": "2026-10-20",
+      "fresh_download_in_this_session": false,
+      "prior_evidence": "Historical registry full-JPEG SHA256 and HTTP 200, not a fresh network result; Met official gallery image independently viewed to verify subject."
+    }
+  ],
+  "visual_observations": {
+    "method": "Met object collection page, main artwork image linked to same accession, and previously registered official API primaryImage identity. The gallery image was viewed directly; full JPEG byte SHA is inherited from October, not newly acquired.",
+    "observed": "Official Met image shows curved line of dancers receding toward the back, a central girl in blue sash, older instructor at right, mirror and poster at left; identical subject to the previously catalogued official primary image and accession 1987.47.1."
+  },
+  "separate_pass_review": {
+    "completed": true,
+    "result": "PASS",
+    "reviewer": "same_assistant_separate_pass",
+    "separate_agent_used": false,
+    "separate_context_used": false,
+    "method": "試験文の作成後、2026-11-30に所蔵館の作品ページOverviewとDBの鑑賞者向け解説を読み直し、追加の場面・理由を照合。",
+    "limitations": "同一担当による確認。今回の対象は検索場面の追加のみ。",
+    "reviewed_artwork_sha256": "307682ff0d4fbef3d69750d66083c6a4e29f35640c1bac35bde5d31b569894b8",
+    "reviewed_visitor_draft_sha256": "061b8e91c52f538a8d0ccf1990026106f9a6e695abcfbddbf47c2fd2a5b7b255",
+    "checks": [
+      {
+        "area": "identity",
+        "finding": "公式作品ページの作品名・画家と既存レコードの一致を確認。"
+      },
+      {
+        "area": "context_and_interpretation",
+        "finding": "所蔵館は一人の試験中、踊り手と母親たちが待っていると説明する。日本語解説の同じ場面から順番待ちを拾い、本人たちの心情は決めない。"
+      },
+      {
+        "area": "emotion",
+        "finding": "日常の気持ちは利用者側のたとえ。鑑賞者や作者の心理を固定しない。"
+      },
+      {
+        "area": "text_and_similarity",
+        "finding": "追加2文は独自の日本語。登録済み鑑賞者向け解説の同じ具体的な場面に遡れる。"
+      }
+    ]
+  },
+  "program_checks": {
+    "result": "PASS",
+    "proposed_artwork_sha256": "307682ff0d4fbef3d69750d66083c6a4e29f35640c1bac35bde5d31b569894b8",
+    "visitor_draft_sha256": "061b8e91c52f538a8d0ccf1990026106f9a6e695abcfbddbf47c2fd2a5b7b255",
+    "proposal_sha256": "4528fb68c10d382eec58c9839fed22a5cd46813d0867d90cae740c1dd0478a60",
+    "checks": [
+      "baseline_record_hash",
+      "published_visitor_draft_hash",
+      "source_url_binding",
+      "canonical_record_hash",
+      "only_new_fitting_and_completion_changed"
+    ],
+    "structure_count": 482,
+    "ai_judgment_included": false,
+    "limitations": "変更2作の構造・参照を確認。画像照合等の以前の確認範囲は previous_completion を参照。"
+  },
+  "proposal": {
+    "path": "drafts/artwork-revisions/met-438817-2026-11-30.json",
+    "sha256": "4528fb68c10d382eec58c9839fed22a5cd46813d0867d90cae740c1dd0478a60",
+    "proposed_artwork_sha256": "307682ff0d4fbef3d69750d66083c6a4e29f35640c1bac35bde5d31b569894b8",
+    "applied_to_catalog": false
+  },
+  "rights_check": {
+    "source_url": "https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources",
+    "locations": [
+      "The Met's Open Access program applies to public-domain artwork images; museum prose is not assumed open licensed.",
+      "Japanese draft uses concise independently worded summaries drawn from verified historical facts, without asserting a license for museum interpretative text."
+    ],
+    "checked_on": "2026-11-06",
+    "result": "PASS",
+    "unresolved_material_issues": [],
+    "finding": "No material rights obstacle identified for storing metadata and newly expressed Japanese description of public-domain painting in GitHub; this is not a legal noninfringement warranty or permission to copy scholarly prose."
+  },
+  "remaining": [],
+  "promotion": {
+    "eligible": true,
+    "production_changed": false,
+    "merged": false,
+    "human_approval_required": false
+  },
+  "notes": [
+    "既に完成したレコードの検索用場面のみ再確認。基準版の作品ハッシュは completion を除く本文。今回の確認範囲は新規の2文と既存の解説・所蔵館Overviewとの一致。",
+    "画像・権利・基本情報と過去の出典確認は previous_completion の記録を継承。画像の再取得・再審査は実施していない。"
+  ],
+  "previous_completion": {
+    "schema_version": "artwork-completion-v2-1",
+    "audit_path": "docs/artwork-completion-audits/met-438817-2026-11-06.json",
+    "audit_sha256": "7992a141970a8c3d1cffe890b077d28aad08804fd154bdb793f02954baa1a4fd",
+    "record_sha256": "e2ad6ad1808250b9dae851d41a7c1cda325415c19ef9d00325f92f9521ca5257"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "artwork-revision-proposal-v1",
+  "id": "met-438817",
+  "baseline_commit": "aaeed87625c682103876386bff8e3a1667b680e2",
+  "baseline_artwork_sha256": "e2ad6ad1808250b9dae851d41a7c1cda325415c19ef9d00325f92f9521ca5257",
+  "hash_encoding": "UTF-8 JSON, ensure_ascii=False, sort_keys=True, separators=(comma,colon)",
+  "changes": [
+    {
+      "path": [
+        "curation",
+        "search_profile",
+        "fitting_situations"
+      ],
+      "before": [
+        {
+          "situation": "試験や練習の本番を待つ緊張を絵の人物と重ねて考えたい",
+          "reason": "約22人の踊り手と母親が待つ中、少女がバレエ教師の前で試験のポーズをとる場面。Metによれば想像上のレッスン。",
+          "strength": 2
+        }
+      ],
+      "reason": "所蔵館は一人の試験中、踊り手と母親たちが待っていると説明する。日本語解説の同じ場面から順番待ちを拾い、本人たちの心情は決めない。",
+      "source_urls": [
+        "https://www.metmuseum.org/art/collection/search/438817"
+      ],
+      "after": [
+        {
+          "situation": "自分の番がまだ来ず、人がしているのを眺めながら時間を過ごしている。",
+          "reason": "一人が教師の前で試験の姿勢をとり、まわりの踊り手や母親は順番を待つ。解説は待ち時間の何気ない姿にも目を向けている。",
+          "strength": 2
+        },
+        {
+          "situation": "試験や練習の本番を待つ緊張を絵の人物と重ねて考えたい",
+          "reason": "約22人の踊り手と母親が待つ中、少女がバレエ教師の前で試験のポーズをとる場面。Metによれば想像上のレッスン。",
+          "strength": 2
+        }
+      ]
+    }
+  ],
+  "visitor_draft_path": "drafts/visitor-explanations/met-438817.json",
+  "visitor_draft_sha256": "061b8e91c52f538a8d0ccf1990026106f9a6e695abcfbddbf47c2fd2a5b7b255",
+  "applied_to_catalog": false,
+  "independent_audit_completed": false,
+  "proposed_artwork_sha256": "307682ff0d4fbef3d69750d66083c6a4e29f35640c1bac35bde5d31b569894b8",
+  "explanation": "所蔵館は一人の試験中、踊り手と母親たちが待っていると説明する。日本語解説の同じ場面から順番待ちを拾い、本人たちの心情は決めない。"
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "artwork-revision-proposal-v1",
+  "id": "met-436123",
+  "baseline_commit": "aaeed87625c682103876386bff8e3a1667b680e2",
+  "baseline_artwork_sha256": "a7c165289168b567b51f71e26e7d926a60385e14512f248d378d4f944e46d262",
+  "hash_encoding": "UTF-8 JSON, ensure_ascii=False, sort_keys=True, separators=(comma,colon)",
+  "changes": [
+    {
+      "path": [
+        "curation",
+        "search_profile",
+        "fitting_situations"
+      ],
+      "before": [
+        {
+          "situation": "舞台とそれを見る観客の奇妙な視線を探りたい",
+          "reason": "ドガがオペラ『悪魔ロベール』の第三幕を描いた。月明かりの修道院跡で死者の修道女たちが舞い、中央の観客は舞台ではなく客席を双眼鏡で見つめる。",
+          "strength": 2
+        }
+      ],
+      "reason": "所蔵館は上演への無関心を、双眼鏡を客席に向ける男性の態度に読んでいる。解説にも同じ具体的な行為と館の読みがある。",
+      "source_urls": [
+        "https://www.metmuseum.org/art/collection/search/436123"
+      ],
+      "after": [
+        {
+          "situation": "目の前のことに飽きて、ついよそを眺めてしまう。",
+          "reason": "上演の最中、男性は双眼鏡を舞台から別の客席へ向けている。所蔵館は、そこに上演に飽きた観客の態度を読み取っている。",
+          "strength": 2
+        },
+        {
+          "situation": "舞台とそれを見る観客の奇妙な視線を探りたい",
+          "reason": "ドガがオペラ『悪魔ロベール』の第三幕を描いた。月明かりの修道院跡で死者の修道女たちが舞い、中央の観客は舞台ではなく客席を双眼鏡で見つめる。",
+          "strength": 2
+        }
+      ]
+    }
+  ],
+  "visitor_draft_path": "drafts/visitor-explanations/met-436123.json",
+  "visitor_draft_sha256": "dab88e382b22db2133e6bb30781a1099aa802149ab14c9c24c95dd3897c69c63",
+  "applied_to_catalog": false,
+  "independent_audit_completed": false,
+  "proposed_artwork_sha256": "43580b61d5868512be93cf697cbd1ac5f8912ce7663aa23f6c270384889191d4",
+  "explanation": "所蔵館は上演への無関心を、双眼鏡を客席に向ける男性の態度に読んでいる。解説にも同じ具体的な行為と館の読みがある。"
+}
